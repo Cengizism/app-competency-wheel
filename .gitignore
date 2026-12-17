@@ -39,7 +39,7 @@ next-env.d.ts
 .env
 .env.local
 
-.code-workspace
+*.code-workspace
 
 # Dist folder
 dist
