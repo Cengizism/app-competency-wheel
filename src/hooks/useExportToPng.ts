@@ -1,6 +1,6 @@
 import { RefObject } from 'react';
 
-const useExportToPng = (svgRef: RefObject<SVGSVGElement>, title: string) => {
+const useExportToPng = (svgRef: RefObject<SVGSVGElement | null>, title: string) => {
   const exportToPng = () => {
     const svg = svgRef.current;
 

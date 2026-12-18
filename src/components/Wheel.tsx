@@ -212,7 +212,6 @@ const Wheel: React.FC<{ slug?: string | null | undefined }> = ({
 
         <Transition
           show={isEditing}
-          className="col-span-3"
           enter="transition-opacity duration-75"
           enterFrom="opacity-0"
           enterTo="opacity-100"
@@ -220,7 +219,7 @@ const Wheel: React.FC<{ slug?: string | null | undefined }> = ({
           leaveFrom="opacity-100"
           leaveTo="opacity-0"
         >
-          <div className="flex flex-col h-full justify-between pt-32 border-e bg-white border-l">
+          <div className="col-span-3 flex flex-col h-full justify-between pt-32 border-e bg-white border-l">
             <Suspense fallback={null}>
               <Competency />
             </Suspense>

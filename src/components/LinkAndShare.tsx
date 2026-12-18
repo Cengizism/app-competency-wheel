@@ -18,12 +18,12 @@ const LinkAndShare = () => {
     share({
       title: wheel?.title ?? "",
       text: DEFAULT_CHECKOUT_MY_WHEEL,
-      url: `${link}?presentation=true` ?? "",
+      url: `${link}?presentation=true`,
     });
   }, [wheel, share, link]);
 
   const handleCopy = useCallback(() => {
-    copyToClipboard(`${link}?presentation=true` ?? "");
+    copyToClipboard(`${link}?presentation=true`);
   }, [copyToClipboard, link]);
 
   return link && typeof navigator.share !== "undefined" ? (

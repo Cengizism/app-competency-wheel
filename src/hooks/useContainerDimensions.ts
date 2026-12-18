@@ -5,7 +5,7 @@ interface Dimensions {
   height: number;
 }
 
-const useContainerDimensions = (): [RefObject<HTMLDivElement>, Dimensions] => {
+const useContainerDimensions = (): [RefObject<HTMLDivElement | null>, Dimensions] => {
   const ref = useRef<HTMLDivElement>(null);
   const [dimensions, setDimensions] = useState<Dimensions>({ width: 0, height: 0 });
 

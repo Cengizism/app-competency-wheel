@@ -29,12 +29,18 @@ describe("App", () => {
   it("passes the slug prop to the Wheel component", () => {
     render(<App slug="test-slug" />);
 
-    expect(Wheel).toHaveBeenCalledWith({ slug: "test-slug" }, {});
+    expect(Wheel).toHaveBeenCalledWith(
+      expect.objectContaining({ slug: "test-slug" }),
+      undefined,
+    );
   });
 
   it("renders the Wheel component without a slug prop if none is provided", () => {
     render(<App />);
 
-    expect(Wheel).toHaveBeenCalledWith({ slug: null }, {});
+    expect(Wheel).toHaveBeenCalledWith(
+      expect.objectContaining({ slug: null }),
+      undefined,
+    );
   });
 });

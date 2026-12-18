@@ -7,6 +7,7 @@ module.exports = {
   transform: {
     "^.+\\.(t|j)sx?$": ["@swc/jest"],
   },
+  transformIgnorePatterns: ["/node_modules/(?!(nanoid)/)"],
   setupFiles: ["./jest.setup.js"],
   setupFilesAfterEnv: [],
   moduleFileExtensions: ["ts", "tsx", "js", "jsx", "json", "node"],
